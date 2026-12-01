@@ -1,2 +1,38 @@
-# analisis-de-creditos-hipotecarios-sniiv
-Análisis exploratorio y dashboard ejecutivo en SQL y Power BI sobre los créditos hipotecarios en México (2016–2026) con datos del SNIIV.
+#### Análisis del Mercado de Créditos Hipotecarios en México (2016–2026)
+
+#### 1. Contexto y Objetivo del Proyecto
+
+El sector hipotecario es un indicador clave del desarrollo económico y acceso a la vivienda en México. Este proyecto analiza más de **7 millones de financiamientos** (equivalentes a **$4.59 billones de pesos**) otorgados entre 2016 y 2026, utilizando datos abiertos del Sistema Nacional de Información e Indicadores de Vivienda (SNIIV). 
+
+**Objetivo:** Identificar tendencias históricas de colocación, comportamiento del ticket promedio y brechas demográficas (por edad, género y nivel de ingresos) para apoyar la toma de decisiones en instituciones financieras o desarrolladoras inmobiliarias. 
+
+#### 2. Herramientas Utilizadas
+
+* **SQL (SQL Server):** Unión de tablas anuales (2016–2026) y limpieza de datos nulos o inconsistentes.
+* **Power BI:** Modelado dimensional (esquema estrella), creación de métricas dinámicas con DAX y visualización ejecutiva.
+
+#### 3. Proceso de ETL y Modelado de Datos
+
+* **Limpieza y transformación:** Se consolidaron los archivos históricos anuales en una tabla maestra de datos. Se estandarizaron los catálogos de entidades federativas y se trataron los registros nulos o "No distribuidos" para evitar sesgos en los promedios.
+* **Arquitectura:** Se diseñó un modelo estrella conectando la tabla de hechos con tablas de dimensiones (Dim_Estados, DIM_Periodos, catálogos demográficos) para optimizar el rendimiento de las consultas.
+
+*(Aquí inserta una captura de tu vista de modelo en Power BI)* 
+
+#### 4. Hallazgos Clave (Insights)
+
+* **Efecto precio sobre volumen:** Aunque el número anual de créditos muestra ciclos de estabilización, el monto total financiado mantiene una tendencia alcista debido al incremento sostenido en el ticket promedio por vivienda.
+* **Núcleo demográfico:** El grupo de **30 a 59 años** concentra la mayor parte tanto de operaciones como de capital colocado, consolidándose como el segmento principal del mercado.
+* **Análisis diferencial (DAX):** Mediante medidas comparativas contra el promedio nacional, se identificó que [menciona aquí un dato de tu pestaña Comparativa de Promedios, ej. los hombres / cierto rango de ingreso] presentan un ticket promedio [X]% superior a la media general.
+
+#### 5. Vistas del Dashboard
+
+* **Visión General:** Evolución histórica de créditos y montos financiados.
+* **Análisis Demográfico:** Distribución por género, rangos de edad e ingresos.
+* **Comparativa de Promedios:** Evaluación del ticket promedio específico frente al promedio general del mercado.
+
+*(Aquí inserta las capturas de pantalla de las páginas de tu dashboard)* 
+
+#### 6. Recomendaciones de Negocio
+
+1. **Productos para jóvenes (<29 años):** Diseñar esquemas de cofinanciamiento o tasas preferenciales enfocadas en primera vivienda para captar al segmento menor de 30 años, donde existe menor penetración.
+2. **Estrategia regional:** Focalizar la oferta comercial en las entidades con mayor crecimiento de ticket promedio, ajustando el portafolio entre vivienda nueva y mejoramientos según la demanda local.
