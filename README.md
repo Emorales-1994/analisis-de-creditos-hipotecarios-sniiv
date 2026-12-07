@@ -22,9 +22,9 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 
 #### 4. Hallazgos Clave (Insights)
 
-* **Contracción cíclica en el volumen general:** El otorgamiento de créditos sigue un patrón marcado de dos años de caída por cada año de recuperación parcial, donde cada nuevo repunte alcanza un nivel inferior al máximo anterior. (Nota metodológica: El desplome en el último punto de la serie responde a datos parciales del año en curso a la fecha de extracción: octubre del año en curso, por lo que no refleja un cierre anual definitivo).
-* **Tendencia decreciente en el segmento masculino:** Tras alcanzar su pico máximo al inicio de la serie, el crédito otorgado a hombres presenta periodos de descenso más prolongados (de 2 a 3 años consecutivos) y rebotes cada vez menores, siendo el principal impulsor de la contracción general.
-* **Mayor resiliencia y crecimiento en el segmento femenino:** A diferencia del segmento masculino, el otorgamiento de créditos a mujeres muestra recuperaciones más altas y sostenidas, logrando superar sus picos previos y alcanzar su máximo histórico justo en el último año completo registrado.
+***Contracción cíclica en el volumen general:** El otorgamiento de créditos sigue un patrón marcado de dos años de caída por cada año de recuperación parcial, donde cada nuevo repunte alcanza un nivel inferior al máximo anterior. (Nota metodológica: El desplome en el último punto de la serie responde a datos parciales del año en curso a la fecha de extracción: octubre del año en curso, por lo que no refleja un cierre anual definitivo).
+**Tendencia decreciente en el segmento masculino:** Tras alcanzar su pico máximo al inicio de la serie, el crédito otorgado a hombres presenta periodos de descenso más prolongados (de 2 a 3 años consecutivos) y rebotes cada vez menores, siendo el principal impulsor de la contracción general.
+**Mayor resiliencia y crecimiento en el segmento femenino:** A diferencia del segmento masculino, el otorgamiento de créditos a mujeres muestra recuperaciones más altas y sostenidas, logrando superar sus picos previos y alcanzar su máximo histórico justo en el último año completo registrado.
 <br>
 <br>
 * **Concentración de Capital y Ticket Promedio por Edad**
