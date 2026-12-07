@@ -23,12 +23,13 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 #### 4. Hallazgos Clave (Insights)
 
 * **Contracción cíclica en el volumen general:** El otorgamiento de créditos sigue un patrón marcado de dos años de caída por cada año de recuperación parcial, donde cada nuevo repunte alcanza un nivel inferior al máximo anterior. (Nota metodológica: El desplome en el último punto de la serie responde a datos parciales del año en curso a la fecha de extracción: octubre del año en curso, por lo que no refleja un cierre anual definitivo).
-**Tendencia decreciente en el segmento masculino:** Tras alcanzar su pico máximo al inicio de la serie, el crédito otorgado a hombres presenta periodos de descenso más prolongados (de 2 a 3 años consecutivos) y rebotes cada vez menores, siendo el principal impulsor de la contracción general.
-**Mayor resiliencia y crecimiento en el segmento femenino:** A diferencia del segmento masculino, el otorgamiento de créditos a mujeres muestra recuperaciones más altas y sostenidas, logrando superar sus picos previos y alcanzar su máximo histórico justo en el último año completo registrado.
-
+***Tendencia decreciente en el segmento masculino:** Tras alcanzar su pico máximo al inicio de la serie, el crédito otorgado a hombres presenta periodos de descenso más prolongados (de 2 a 3 años consecutivos) y rebotes cada vez menores, siendo el principal impulsor de la contracción general.
+***Mayor resiliencia y crecimiento en el segmento femenino:** A diferencia del segmento masculino, el otorgamiento de créditos a mujeres muestra recuperaciones más altas y sostenidas, logrando superar sus picos previos y alcanzar su máximo histórico justo en el último año completo registrado.
+*
+*
 * **Concentración de Capital y Ticket Promedio por Edad**
-**Predominio del grupo de 30 a 59 años en volumen y capital:** Este segmento concentra el 69.41% del total de créditos otorgados y absorbe el 76.24% del monto financiero total. Esta diferencia porcentual indica que, además de ser el grupo más activo, accede a financiamientos de mayor valor individual en comparación con los menores de 29 años (quienes representan el 24.92% de los créditos pero el 18.76% del capital).
-**Mayor ticket promedio en adultos mayores:** Aunque el segmento de 60 años o más representa la menor proporción del mercado (alrededor del 4.5% en operaciones y 4.99% en monto), la comparativa histórica muestra que su monto promedio por crédito suele superar la media general en distintos periodos, registrando un fuerte repunte en el último año analizado.
+***Predominio del grupo de 30 a 59 años en volumen y capital:** Este segmento concentra el 69.41% del total de créditos otorgados y absorbe el 76.24% del monto financiero total. Esta diferencia porcentual indica que, además de ser el grupo más activo, accede a financiamientos de mayor valor individual en comparación con los menores de 29 años (quienes representan el 24.92% de los créditos pero el 18.76% del capital).
+* **Mayor ticket promedio en adultos mayores:** Aunque el segmento de 60 años o más representa la menor proporción del mercado (alrededor del 4.5% en operaciones y 4.99% en monto), la comparativa histórica muestra que su monto promedio por crédito suele superar la media general en distintos periodos, registrando un fuerte repunte en el último año analizado.
 
 #### 5. Vistas del Dashboard
 
