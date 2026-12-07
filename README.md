@@ -26,6 +26,8 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 * **Tendencia decreciente en el segmento masculino:** Tras alcanzar su pico máximo al inicio de la serie, el crédito otorgado a hombres presenta periodos de descenso más prolongados (de 2 a 3 años consecutivos) y rebotes cada vez menores, siendo el principal impulsor de la contracción general.
 * **Mayor resiliencia y crecimiento en el segmento femenino:** A diferencia del segmento masculino, el otorgamiento de créditos a mujeres muestra recuperaciones más altas y sostenidas, logrando superar sus picos previos y alcanzar su máximo histórico justo en el último año completo registrado.
 
+  
+
 * **Núcleo demográfico:** El grupo de **30 a 59 años** concentra la mayor parte tanto de operaciones como de capital colocado, consolidándose como el segmento principal del mercado.
 * **Análisis diferencial (DAX):** Mediante medidas comparativas contra el promedio nacional, se identificó que [menciona aquí un dato de tu pestaña Comparativa de Promedios, ej. los hombres / cierto rango de ingreso] presentan un ticket promedio [X]% superior a la media general.
 
