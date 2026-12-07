@@ -4,7 +4,7 @@
 
 El sector hipotecario es un indicador clave del desarrollo económico y acceso a la vivienda en México. Este proyecto analiza más de **7 millones de financiamientos** (equivalentes a **$4.59 billones de pesos**) otorgados entre 2016 y 2026, utilizando datos abiertos del Sistema Nacional de Información e Indicadores de Vivienda (SNIIV). 
 
-**Objetivo:** Identificar tendencias históricas de colocación, comportamiento del ticket promedio y brechas demográficas (por edad, género y nivel de ingresos) para apoyar la toma de decisiones en instituciones financieras o desarrolladoras inmobiliarias. 
+**Objetivo:** Identificar tendencias históricas de colocación, comportamiento del crédito promedio y brechas demográficas (por edad, género y nivel de ingresos) para apoyar la toma de decisiones en instituciones financieras o desarrolladoras inmobiliarias. 
 
 #### 2. Herramientas Utilizadas
 
@@ -13,10 +13,12 @@ El sector hipotecario es un indicador clave del desarrollo económico y acceso a
 
 #### 3. Proceso de ETL y Modelado de Datos
 
-* **Limpieza y transformación:** Se consolidaron los archivos históricos anuales en una tabla maestra de datos. Se estandarizaron los catálogos de entidades federativas y se trataron los registros nulos o "No distribuidos" para evitar sesgos en los promedios.
+* **Limpieza y transformación:** Se consolidaron los archivos históricos anuales en una tabla maestra de datos. Se estandarizaron los catálogos de entidades federativas.
+En un primer análisis exploratorio, se realizaron distintas "querys" en base al indicador a analizar. Realizando consultas por rangos de edades, genero y el tipo de crédito otorgado.
+Al realizarlo de esta forma se encontraron inconsistencias en el total de créditos otorgados y el total del monto de los mismos, por lo que se decidió realizar una consulta centralizada con todos los indicadores claves (query "consulta_completa")
 * **Arquitectura:** Se diseñó un modelo estrella conectando la tabla de hechos con tablas de dimensiones (Dim_Estados, DIM_Periodos, catálogos demográficos) para optimizar el rendimiento de las consultas.
 
-*(Aquí inserta una captura de tu vista de modelo en Power BI)* 
+<img width="1217" height="491" alt="image" src="https://github.com/user-attachments/assets/fe7f320b-d692-4dcf-892f-bc53a73381bc" />
 
 #### 4. Hallazgos Clave (Insights)
 
