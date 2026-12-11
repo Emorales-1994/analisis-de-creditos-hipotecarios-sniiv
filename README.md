@@ -14,7 +14,7 @@ El sector hipotecario es un indicador clave del desarrollo económico y acceso a
 #### Proceso de ETL y Modelado de Datos
 
 * **Limpieza y transformación:** Se consolidaron los archivos históricos anuales en una tabla maestra de datos. Se estandarizaron los catálogos de entidades federativas.
-En un primer análisis exploratorio, se realizaron distintas "querys" en base al indicador a analizar. Realizando consultas por rangos de edades, genero y el tipo de crédito otorgado.
+En un primer análisis exploratorio, se realizaron distintas "queries" en base al indicador a analizar. Realizando consultas por rangos de edades, genero y el tipo de crédito otorgado.
 Al realizarlo de esta forma se encontraron inconsistencias en el total de créditos otorgados y el total del monto de los mismos, por lo que se decidió realizar una consulta centralizada con todos los indicadores claves (query "consulta_completa")
 * **Arquitectura:** Se diseñó un modelo estrella conectando la tabla de hechos con tablas de dimensiones (Dim_Estados, DIM_Periodos, catálogos demográficos) para optimizar el rendimiento de las consultas.
 
