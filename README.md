@@ -1,17 +1,17 @@
 #### Análisis del Mercado de Créditos Hipotecarios en México (2016–2026)
 
-#### 1. Contexto y Objetivo del Proyecto
+#### Contexto y Objetivo del Proyecto
 
 El sector hipotecario es un indicador clave del desarrollo económico y acceso a la vivienda en México. Este proyecto analiza más de **7 millones de financiamientos** (equivalentes a **$4.59 billones de pesos**) otorgados entre 2016 y 2026, utilizando datos abiertos del Sistema Nacional de Información e Indicadores de Vivienda (SNIIV). 
 
 **Objetivo:** Identificar tendencias históricas de colocación, comportamiento del crédito promedio y brechas demográficas (por edad, género y nivel de ingresos) para apoyar la toma de decisiones en instituciones financieras o desarrolladoras inmobiliarias. 
 
-#### 2. Herramientas Utilizadas
+#### Herramientas Utilizadas
 
 * **SQL (SQL Server):** Unión de tablas anuales (2016–2026) y limpieza de datos nulos o inconsistentes.
 * **Power BI:** Modelado dimensional (esquema estrella), creación de métricas dinámicas con DAX y visualización ejecutiva.
 
-#### 3. Proceso de ETL y Modelado de Datos
+#### Proceso de ETL y Modelado de Datos
 
 * **Limpieza y transformación:** Se consolidaron los archivos históricos anuales en una tabla maestra de datos. Se estandarizaron los catálogos de entidades federativas.
 En un primer análisis exploratorio, se realizaron distintas "querys" en base al indicador a analizar. Realizando consultas por rangos de edades, genero y el tipo de crédito otorgado.
@@ -20,7 +20,7 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 
 <img width="1217" height="491" alt="image" src="https://github.com/user-attachments/assets/fe7f320b-d692-4dcf-892f-bc53a73381bc" />
 
-#### 4. Hallazgos Clave (Insights)
+#### Hallazgos Clave (Insights)
 **Contracción cíclica en el volumen general:** El otorgamiento de créditos sigue un patrón marcado de dos años de caída por cada año de recuperación parcial, donde cada nuevo repunte alcanza un nivel inferior al máximo anterior. (Nota metodológica: El desplome en el último punto de la serie responde a datos parciales del año en curso a la fecha de extracción: octubre del año en curso, por lo que no refleja un cierre anual definitivo).
 * **Tendencia decreciente en el segmento masculino:** Tras alcanzar su pico máximo al inicio de la serie, el crédito otorgado a hombres presenta periodos de descenso más prolongados (de 2 a 3 años consecutivos) y rebotes cada vez menores, siendo el principal impulsor de la contracción general.
 * **Mayor resiliencia y crecimiento en el segmento femenino:** A diferencia del segmento masculino, el otorgamiento de créditos a mujeres muestra recuperaciones más altas y sostenidas, logrando superar sus picos previos y alcanzar su máximo histórico justo en el último año completo registrado.
@@ -45,15 +45,8 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 * **Reconfiguración abrupta en 2025 (Vivienda usada vs. Mejoramientos):** Tras mantener un comportamiento estable de alrededor de 200,000 créditos anuales y un crecimiento constante en capital hasta 2024, la **vivienda usada** sufrió un desplome pronunciado en 2025 tanto en volumen como en monto. De forma inversa, los créditos para **mejoramientos** registraron en ese mismo año un repunte histórico en ambas métricas, posicionándose como el segundo motor de colocación financiera del país.
 
 
-#### 5. Vistas del Dashboard
+#### Recomendaciones Estratégicas de Negocio
 
-* **Visión General:** Evolución histórica de créditos y montos financiados.
-* **Análisis Demográfico:** Distribución por género, rangos de edad e ingresos.
-* **Comparativa de Promedios:** Evaluación del ticket promedio específico frente al promedio general del mercado.
-
-*(Aquí inserta las capturas de pantalla de las páginas de tu dashboard)* 
-
-#### 6. Recomendaciones de Negocio
-
-1. **Productos para jóvenes (<29 años):** Diseñar esquemas de cofinanciamiento o tasas preferenciales enfocadas en primera vivienda para captar al segmento menor de 30 años, donde existe menor penetración.
-2. **Estrategia regional:** Focalizar la oferta comercial en las entidades con mayor crecimiento de ticket promedio, ajustando el portafolio entre vivienda nueva y mejoramientos según la demanda local.
+* **Esquemas de cofinanciamiento para jóvenes (`<29 años`):** Dado que este segmento concentra el 26.79% de las operaciones pero apenas el 18.76% del capital (concentrándose en rangos salariales de hasta 6.00 UMAs), se recomienda diseñar productos de cofinanciamiento y tasas escalonadas para primera vivienda que compensen el encarecimiento del mercado y eleven su capacidad de compra.
+* **Focalización regional y adaptación del portafolio:** Priorizar la oferta comercial en las entidades con mayor volumen y crédito promedio (como Ciudad de México, Nuevo León, Jalisco y Estado de México), equilibrando la colocación entre **vivienda nueva** (para segmentos de altos ingresos) y **mejoramientos** (aprovechando el fuerte dinamismo mostrado por este producto en 2025).
+* **Impulso al crédito promedio en el segmento femenino:** Ante la paridad alcanzada en el número de créditos en 2025 frente a una brecha de capital de $120.68 mil millones de pesos, existe una oportunidad clara para ofrecer productos hipotecarios de mayor monto y consolidación patrimonial dirigidos a mujeres en edad productiva y madura (30 años en adelante).
