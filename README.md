@@ -29,8 +29,9 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 
   
 **Concentración de Capital y Ticket Promedio por Edad**
- * **Predominio del grupo de 30 a 59 años en volumen y capital:** Este segmento concentra el 69.41% del total de créditos otorgados y absorbe el 76.24% del monto financiero total. Esta diferencia porcentual indica que, además de ser el grupo más activo, accede a financiamientos de mayor valor individual en comparación con los menores de 29 años (quienes representan el 24.92% de los créditos pero el 18.76% del capital).
- * **Mayor ticket promedio en adultos mayores:** Aunque el segmento de 60 años o más representa la menor proporción del mercado (alrededor del 4.5% en operaciones y 4.99% en monto), la comparativa histórica muestra que su monto promedio por crédito suele superar la media general en distintos periodos, registrando un fuerte repunte en el último año analizado.
+
+* **Predominio del grupo de 30 a 59 años en volumen y capital:** Este segmento concentra el 69.41% del total de créditos otorgados y absorbe el 76.24% del monto financiero total. Esta diferencia porcentual indica que, además de ser el grupo más activo, accede a financiamientos de mayor valor individual en comparación con los menores de 29 años (quienes representan el 26.79% de los créditos pero el 18.76% del capital).
+* **Mayor ticket promedio y mejor desempeño en mujeres adultas mayores:** Aunque el segmento de 60 años o más representa la menor proporción del mercado (3.8% en operaciones y 4.99% en monto general), presenta un ticket promedio superior a la media. Al segmentar por género, las mujeres de 60 años o más absorben una mayor proporción del capital de su grupo (5.16%) frente a los hombres de la misma edad (4.89%), reflejando una mayor participación financiera en etapas maduras para el sector femenino.
 
 
 #### 5. Vistas del Dashboard
