@@ -39,6 +39,11 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 * **Dominio del grupo de 30 a 59 años en altos ingresos:** Este segmento mantiene el liderazgo en todos los niveles salariales, pero acentúa su participación en los extremos, especialmente en el nivel **mayor a 12.00 UMAs**, donde concentra el **86.62%** de las operaciones y el **86.64%** del monto (segmento que por sí solo absorbe 1.82 billones de pesos del capital total).
 * **Mayor peso de adultos mayores (`60 o más`) en ingresos medios-altos y base:** A diferencia de los jóvenes, la participación en capital de los adultos mayores gana terreno en los niveles salariales superiores, alcanzando el **5.3%** en el rango de **9.01 a 12.00 UMAs** y el **6.67%** en **mayores a 12.00 UMAs**, además de mantener una presencia relevante en la base de hasta 2.6 UMAs (**5.4%**).
 
+**Comportamiento por Tipo de Crédito y Cambio Estructural en 2025**
+
+* **Liderazgo sostenido de la vivienda nueva y efecto inflación:** La adquisición de **vivienda nueva** domina el mercado en todos los años analizados, concentrando la mayor parte tanto de las operaciones como del capital financiado. Destaca que, aunque su número de créditos disminuyó gradualmente entre 2016 y 2024, el monto total colocado creció de forma sostenida hasta alcanzar su máximo en 2025, reflejando el encarecimiento continuo de la vivienda nueva.
+* **Reconfiguración abrupta en 2025 (Vivienda usada vs. Mejoramientos):** Tras mantener un comportamiento estable de alrededor de 200,000 créditos anuales y un crecimiento constante en capital hasta 2024, la **vivienda usada** sufrió un desplome pronunciado en 2025 tanto en volumen como en monto. De forma inversa, los créditos para **mejoramientos** registraron en ese mismo año un repunte histórico en ambas métricas, posicionándose como el segundo motor de colocación financiera del país.
+
 
 #### 5. Vistas del Dashboard
 
