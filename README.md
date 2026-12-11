@@ -33,6 +33,12 @@ Al realizarlo de esta forma se encontraron inconsistencias en el total de crédi
 * **Predominio del grupo de 30 a 59 años en volumen y capital:** Este segmento concentra el 69.41% del total de créditos otorgados y absorbe el 76.24% del monto financiero total. Esta diferencia porcentual indica que, además de ser el grupo más activo, accede a financiamientos de mayor valor individual en comparación con los menores de 29 años (quienes representan el 26.79% de los créditos pero el 18.76% del capital).
 * **Mayor ticket promedio y mejor desempeño en mujeres adultas mayores:** Aunque el segmento de 60 años o más representa la menor proporción del mercado (3.8% en operaciones y 4.99% en monto general), presenta un ticket promedio superior a la media. Al segmentar por género, las mujeres de 60 años o más absorben una mayor proporción del capital de su grupo (5.16%) frente a los hombres de la misma edad (4.89%), reflejando una mayor participación financiera en etapas maduras para el sector femenino.
 
+**Distribución por Nivel Salarial (UMAs) y Edad**
+
+* **Concentración de jóvenes (`<29`) en ingresos bajos y medios-bajos:** El segmento menor de 29 años alcanza su mayor participación en los rangos de hasta 6.00 UMAs, logrando su pico máximo en el nivel de **2.61 a 4.00 UMAs** (donde representa el 36.04% del monto financiado), seguido por el rango de **4.01 a 6.00 UMAs** (31.49%). A partir de las 6.01 UMAs su presencia cae de forma pronunciada hasta reducirse a apenas el 6.7% del capital en el segmento superior a 12.00 UMAs, reflejando la relación entre juventud y menores ingresos iniciales.
+* **Dominio del grupo de 30 a 59 años en altos ingresos:** Este segmento mantiene el liderazgo en todos los niveles salariales, pero acentúa su participación en los extremos, especialmente en el nivel **mayor a 12.00 UMAs**, donde concentra el **86.62%** de las operaciones y el **86.64%** del monto (segmento que por sí solo absorbe 1.82 billones de pesos del capital total).
+* **Mayor peso de adultos mayores (`60 o más`) en ingresos medios-altos y base:** A diferencia de los jóvenes, la participación en capital de los adultos mayores gana terreno en los niveles salariales superiores, alcanzando el **5.3%** en el rango de **9.01 a 12.00 UMAs** y el **6.67%** en **mayores a 12.00 UMAs**, además de mantener una presencia relevante en la base de hasta 2.6 UMAs (**5.4%**).
+
 
 #### 5. Vistas del Dashboard
 
